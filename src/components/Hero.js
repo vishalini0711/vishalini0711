@@ -1,4 +1,4 @@
-import { FaGitlab, FaLinkedin } from "react-icons/fa";
+import { FaGithub, FaGitHub, FaLinkedin } from "react-icons/fa";
 import { motion } from "framer-motion";
 
 export default function Hero() {
@@ -34,11 +34,11 @@ export default function Hero() {
   </a>
 
   <a
-    href="https://gitlab.com/vishalini0711-group/Vishalini0711-project"
+    href="https://github.com/vishalini0711?tab=repositories"
     target="_blank"
     rel="noopener noreferrer"
   >
-    <FaGitlab />
+    <FaGithub />
   </a>
 
 </div>

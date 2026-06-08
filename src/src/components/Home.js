@@ -1,1 +1,0 @@
-export default function Home(){return <section className="hero"><h1>I'm VISHALINI AJ.</h1><h3>Java Full Stack Developer</h3></section>}

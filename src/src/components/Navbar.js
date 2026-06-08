@@ -1,1 +1,0 @@
-export default function Navbar(){return <nav className="navbar"><h2>Vishalini AJ</h2></nav>}
